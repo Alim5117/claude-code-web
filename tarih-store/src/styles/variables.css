@@ -1,0 +1,32 @@
+/* Palette sampled from G_Fon.jpg (cream + tonal calligraphy) and G_Front/G_Back (olive hoodie, mustard print). */
+:root {
+  --color-background: #faf3e6;
+  --color-background-secondary: #f1e9d8;
+  --color-surface: #ddd6cc;
+  --color-text-primary: #26251b;
+  --color-text-secondary: #5c5a48;
+  --color-accent: #7b7459;
+  --color-accent-deep: #4f4a35;
+  --color-accent-light: #d4b53c;
+  --color-border: #e0d6c0;
+  --color-border-strong: #b9ad8f;
+
+  --font-primary: "Manrope Variable", system-ui, sans-serif;
+  --font-display: "Unbounded Variable", "Manrope Variable", sans-serif;
+
+  --container-width: 1280px;
+  --gutter: clamp(1.25rem, 5vw, 4rem);
+  --header-h: 64px;
+  --spacing-section: clamp(4.5rem, 11vw, 9rem);
+
+  --transition-default: 220ms ease;
+  --ease-out: cubic-bezier(.2, .7, .2, 1);
+
+  --fs-display: clamp(1.8rem, 4.3vw, 3.9rem);
+  --fs-mega: clamp(1.5rem, 6vw, 5rem);
+  --fs-h2: clamp(1.6rem, 4.2vw, 3.5rem);
+  --fs-h3: clamp(1.4rem, 2.4vw, 1.9rem);
+  --fs-lead: clamp(1.05rem, 1.5vw, 1.3rem);
+  --fs-body: 1rem;
+  --fs-caption: .78rem;
+}

@@ -1,0 +1,4 @@
+.youtube__inner { display: flex; flex-wrap: wrap; gap: 2rem clamp(2rem, 6vw, 6rem); justify-content: space-between; align-items: flex-end; }
+.youtube__inner > div:first-child { display: grid; gap: 1.25rem; }
+.youtube__side { display: grid; gap: 1.5rem; justify-items: start; max-width: 28rem; }
+.youtube__side .lead { margin: 0; }

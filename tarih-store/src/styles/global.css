@@ -1,0 +1,32 @@
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; font-family: var(--font-primary); font-size: var(--fs-body); line-height: 1.6;
+  color: var(--color-text-primary); background: var(--color-background);
+  overflow-x: hidden;
+}
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+p { margin: 0; }
+:focus-visible { outline: 2px solid var(--color-accent-deep); outline-offset: 3px; }
+.cta :focus-visible, .footer :focus-visible, .philosophy :focus-visible { outline-color: var(--color-accent-light); }
+
+.container { width: min(100% - 2 * var(--gutter), var(--container-width)); margin-inline: auto; }
+.section { padding-block: var(--spacing-section); scroll-margin-top: var(--header-h); }
+.section--tint { background: var(--color-background-secondary); }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .6rem; min-height: 52px; padding: 0 1.75rem;
+  font: inherit; font-weight: 600; font-size: .95rem; border: 1px solid transparent; cursor: pointer;
+  transition: background var(--transition-default), color var(--transition-default), border-color var(--transition-default), transform var(--transition-default);
+}
+.btn:active { transform: translateY(1px); }
+.btn--primary { background: var(--color-text-primary); color: var(--color-background); }
+.btn--primary:hover { background: var(--color-accent-deep); }
+.btn--ghost { border-color: var(--color-text-primary); }
+.btn--ghost:hover { background: var(--color-text-primary); color: var(--color-background); }
+.btn--light { background: var(--color-background); color: var(--color-text-primary); }
+.btn--light:hover { background: #fff; }
+
+/* Calligraphy pattern from G_Fon: used as soft single backdrop, never tiled (source is not seamless). */
+.has-pattern { background: url("/images/G_Fon.webp") center 30% / cover no-repeat, var(--color-background); }

@@ -1,0 +1,15 @@
+.gallery__switch { display: none; gap: .25rem; padding: .25rem; margin-bottom: 1rem; background: var(--color-background-secondary); border: 1px solid var(--color-border); width: fit-content; }
+.gallery__switch button { min-height: 44px; padding: 0 1.25rem; border: 0; background: none; font: inherit; font-size: .9rem; color: var(--color-text-secondary); cursor: pointer; transition: all var(--transition-default); }
+.gallery__switch button[aria-pressed="true"] { background: var(--color-text-primary); color: var(--color-background); }
+.gallery__frames { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(.75rem, 2vw, 1.5rem); }
+.gallery__frame { margin: 0; position: relative; overflow: hidden; background: var(--color-surface); }
+.gallery__frame img { width: 100%; height: auto; aspect-ratio: 1817 / 2272; object-fit: cover; transition: transform .8s var(--ease-out); }
+.gallery__frame:hover img { transform: scale(1.035); }
+.gallery__frame .caption { position: absolute; left: .9rem; bottom: .8rem; }
+
+@media (max-width: 760px) {
+  .gallery__switch { display: flex; }
+  .gallery__frames { grid-template-columns: 1fr; }
+  .gallery__frame { display: none; }
+  .gallery__frame.is-active { display: block; }
+}

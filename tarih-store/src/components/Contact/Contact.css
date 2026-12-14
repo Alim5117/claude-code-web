@@ -1,0 +1,6 @@
+.contact__inner { display: grid; gap: 1.5rem; justify-items: start; }
+.contact__inner > * { margin: 0; }
+.contact__inner .h2 { max-width: 16ch; }
+.contact__inner .lead { max-width: 34rem; }
+.contact__email { display: grid; gap: .25rem; margin: .5rem 0; }
+.contact__address { font-family: var(--font-display); font-size: clamp(1.1rem, 4.4vw, 2.25rem); user-select: all; overflow-wrap: anywhere; }

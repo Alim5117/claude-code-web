@@ -1,0 +1,11 @@
+.philosophy { position: relative; background: var(--color-text-primary); color: var(--color-background); overflow: hidden; }
+.philosophy::before { content: ""; position: absolute; inset: 0; background: url("/images/G_Fon.webp") center / cover no-repeat; opacity: .07; filter: invert(1); pointer-events: none; }
+.philosophy .container { position: relative; }
+.philosophy .eyebrow { color: color-mix(in srgb, var(--color-background) 65%, transparent); }
+.philosophy__title { font-family: var(--font-display); font-weight: 500; font-size: var(--fs-mega); line-height: 1.02; letter-spacing: -.02em; margin: 1.5rem 0 clamp(2rem, 5vw, 4rem); }
+.philosophy__title span { display: block; }
+.philosophy__title span:nth-child(2) { padding-left: clamp(0rem, 5vw, 5rem); color: var(--color-accent-light); }
+.philosophy__title span:nth-child(3) { padding-left: clamp(0rem, 10vw, 10rem); }
+.philosophy__copy { display: grid; gap: 1.25rem; max-width: 38rem; margin-left: auto; color: color-mix(in srgb, var(--color-background) 82%, transparent); }
+.philosophy__copy .lead { color: var(--color-background); }
+@media (max-width: 760px) { .philosophy__copy { margin-left: 0; } }

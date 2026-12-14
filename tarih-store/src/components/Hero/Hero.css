@@ -1,0 +1,15 @@
+.hero { position: relative; overflow: hidden; padding-block: clamp(2rem, 5vw, 4.5rem) clamp(3rem, 7vw, 6rem); }
+.hero__grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: clamp(1.5rem, 4vw, 4rem); align-items: center; }
+.hero__text { position: relative; z-index: 1; }
+.hero__text .display { margin-block: 1.25rem 1.75rem; }
+.hero__text .lead { max-width: 34rem; }
+.hero__cta { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2.25rem; }
+.hero__figure { margin: 0; justify-self: end; width: 100%; max-width: 560px; background: var(--color-surface); position: relative; }
+.hero__figure img { width: 100%; height: auto; aspect-ratio: 1817 / 2272; object-fit: cover; }
+.hero__caption { position: absolute; left: 1rem; bottom: 1rem; }
+
+@media (max-width: 900px) {
+  .hero__grid { grid-template-columns: 1fr; }
+  .hero__figure { justify-self: center; max-width: 440px; }
+  .hero__cta .btn { flex: 1 1 100%; }
+}

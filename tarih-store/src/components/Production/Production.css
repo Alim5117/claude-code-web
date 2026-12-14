@@ -1,0 +1,6 @@
+.production__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(2rem, 6vw, 6rem); align-items: center; }
+.production__figure { margin: 0; overflow: hidden; background: var(--color-surface); }
+.production__figure img { width: 100%; height: auto; aspect-ratio: 1817 / 2272; object-fit: cover; }
+.production__text { display: grid; gap: 1.5rem; justify-items: start; }
+.production__text .h2 { max-width: 14ch; }
+@media (max-width: 900px) { .production__grid { grid-template-columns: 1fr; } .production__figure { max-width: 480px; } }

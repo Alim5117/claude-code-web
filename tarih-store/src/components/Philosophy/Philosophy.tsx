@@ -1,10 +1,17 @@
+import { lazy, Suspense } from "react";
 import { useReveal } from "../../hooks/useReveal";
+const ShaderAnimation = lazy(() =>
+  import("../ui/shader-animation").then((m) => ({ default: m.ShaderAnimation })),
+);
 import "./Philosophy.css";
 
 export function Philosophy() {
   const ref = useReveal<HTMLDivElement>();
   return (
     <section className="section philosophy" id="philosophy" aria-labelledby="philosophy-title">
+      <Suspense fallback={null}>
+        <ShaderAnimation className="philosophy__shader" />
+      </Suspense>
       <div className="container reveal" ref={ref}>
         <p className="eyebrow">03 — Философия</p>
         <h2 id="philosophy-title" className="philosophy__title">

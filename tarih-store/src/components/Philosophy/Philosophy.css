@@ -1,6 +1,8 @@
 .philosophy { position: relative; background: var(--color-text-primary); color: var(--color-background); overflow: hidden; }
 .philosophy::before { content: ""; position: absolute; inset: 0; background: url("/images/G_Fon.webp") center / cover no-repeat; opacity: .07; filter: invert(1); pointer-events: none; }
-.philosophy .container { position: relative; }
+.philosophy__shader { opacity: .55; }
+.philosophy::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(38,37,27,.75), rgba(38,37,27,.35)); pointer-events: none; }
+.philosophy .container { z-index: 1; position: relative; }
 .philosophy .eyebrow { color: color-mix(in srgb, var(--color-background) 65%, transparent); }
 .philosophy__title { font-family: var(--font-display); font-weight: 500; font-size: var(--fs-mega); line-height: 1.02; letter-spacing: -.02em; margin: 1.5rem 0 clamp(2rem, 5vw, 4rem); }
 .philosophy__title span { display: block; }

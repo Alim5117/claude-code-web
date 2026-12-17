@@ -1,5 +1,5 @@
 .philosophy { position: relative; background: var(--color-text-primary); color: var(--color-background); overflow: hidden; }
-.philosophy::before { content: ""; position: absolute; inset: 0; background: url("/images/G_Fon.webp") center / cover no-repeat; opacity: .07; filter: invert(1); pointer-events: none; }
+.philosophy::before { content: ""; position: absolute; inset: 0; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' fill='none' stroke='%23d4b53c' stroke-opacity='.16'%3E%3Cpath d='M28 40V24c0-10-16-10-16 0 0 7 9 7 9 0M28 24c0-10 16-10 16 0 0 7-9 7-9 0M28 46l4 4-4 4-4-4z'/%3E%3C/svg%3E"); z-index: 1; pointer-events: none; }
 .philosophy__shader { opacity: .55; }
 .philosophy::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(38,37,27,.75), rgba(38,37,27,.35)); pointer-events: none; }
 .philosophy .container { z-index: 1; position: relative; }

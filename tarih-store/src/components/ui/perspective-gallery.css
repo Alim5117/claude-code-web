@@ -1,4 +1,4 @@
-.pgallery { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 600px; width: 100%; overflow: hidden; padding: var(--spacing-section) 1.5rem; background: var(--color-background-secondary); color: var(--color-text-primary); outline: none; }
+.pgallery { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 600px; width: 100%; overflow: hidden; padding: var(--spacing-section) 1.5rem; background: rgb(241 233 216 / .7); color: var(--color-text-primary); outline: none; }
 .pgallery__title { max-width: 42rem; margin: 0; text-align: center; text-wrap: balance; font-family: var(--font-display); font-weight: 500; font-size: var(--fs-h2); line-height: 1.1; letter-spacing: -.02em; overflow-wrap: break-word; }
 .pgallery__desc { margin: 1rem 0 0; text-align: center; font-size: .9rem; color: var(--color-text-secondary); }
 .pgallery__stage { position: relative; margin-top: 3rem; height: 20rem; width: 100%; max-width: 64rem; perspective: 1400px; transform-style: preserve-3d; }

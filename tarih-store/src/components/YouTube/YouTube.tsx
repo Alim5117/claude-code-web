@@ -1,3 +1,4 @@
+import { Medallion } from "../Ornaments/Ornaments";
 import { YoutubeIcon } from "../BrandIcons";
 import { brandConfig } from "../../data/brandConfig";
 import { ExternalLink } from "../ExternalLink";
@@ -5,7 +6,8 @@ import "./YouTube.css";
 
 export function YouTube() {
   return (
-    <section className="section section--tint youtube" id="youtube" aria-labelledby="youtube-title">
+    <section className="section section--tint youtube has-ornament" id="youtube" aria-labelledby="youtube-title">
+      <Medallion className="ornament--tr" />
       <div className="container youtube__inner">
         <div>
           <p className="eyebrow">05 — Видео</p>

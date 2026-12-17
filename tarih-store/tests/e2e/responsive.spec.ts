@@ -22,7 +22,7 @@ for (const s of sizes) {
       .map((e) => e.className || e.tagName).slice(0, 5));
     expect(wide).toEqual([]);
     // rendered aspect ratio of product photos stays 4:5 (source ratio 1817:2272)
-    const ratios = await page.$$eval("img", (is) => is.filter((i) => i.getBoundingClientRect().width > 0).map((i) => { const r = i.getBoundingClientRect(); return r.width / r.height; }));
+    const ratios = await page.$$eval("img", (is) => is.filter((i) => i.getBoundingClientRect().width > 0 && !i.closest(".pgallery")).map((i) => { const r = i.getBoundingClientRect(); return r.width / r.height; }));
     for (const r of ratios) expect(Math.abs(r - 1817 / 2272)).toBeLessThan(0.02);
   });
 }

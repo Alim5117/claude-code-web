@@ -1,0 +1,20 @@
+/* Two-tone neon headings: yellow over orange on every line, dark-orange outline, glow. */
+.neon, .display, .h2, .pgallery__title, .cta__title, .philosophy__title {
+  --neon-line: 1.12em;
+  line-height: var(--neon-line);
+  color: transparent;
+  background: linear-gradient(180deg, #ffd814 0 46%, #ff7a00 62% 100%) 0 0 / 100% var(--neon-line);
+  -webkit-background-clip: text;
+  background-clip: text;
+  /* outline via shadows: text-stroke would expose Unbounded's overlapping contours */
+  --neon-outline: drop-shadow(1px 0 0 #b85000) drop-shadow(-1px 0 0 #b85000) drop-shadow(0 1px 0 #b85000) drop-shadow(0 -1px 0 #b85000);
+  filter: var(--neon-outline) drop-shadow(0 0 10px rgb(255 150 0 / .45));
+}
+.philosophy__title, .cta__title {
+  filter: drop-shadow(0 0 6px #ff9d00) drop-shadow(0 0 22px rgb(255 122 0 / .75));
+}
+.hero .display { animation: neon-pulse 3.2s ease-in-out infinite; }
+@keyframes neon-pulse {
+  50% { filter: var(--neon-outline) drop-shadow(0 0 22px rgb(255 140 0 / .8)); }
+}
+@media (prefers-reduced-motion: reduce) { .hero .display { animation: none; } }

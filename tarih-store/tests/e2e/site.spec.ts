@@ -57,7 +57,7 @@ test("PW-04b mobile switcher shows one view at a time", async ({ page, isMobile 
   await page.goto("/#products");
   const frames = page.locator(".card--hoodie .gallery__frame");
   await expect(frames.filter({ visible: true })).toHaveCount(1);
-  await page.getByRole("button", { name: "Сзади" }).click();
+  await page.getByRole("button", { name: "Сзади", exact: true }).click();
   await expect(frames.nth(1)).toBeVisible();
   await expect(frames.nth(0)).toBeHidden();
 });

@@ -1,2 +1,3 @@
+.products__border { margin-bottom: 2.5rem; }
 .products__head { display: grid; gap: 1.25rem; max-width: 40rem; margin-bottom: clamp(2.5rem, 6vw, 5rem); }
 .products__list { display: grid; gap: clamp(3rem, 7vw, 6rem); }
